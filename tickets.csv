@@ -1,0 +1,7 @@
+id,crane,task,due,status
+SD-104,Gantry 4,Confirm parts list,2026-05-13,Open
+SD-101,Gantry 1,File service note,2026-05-10,Closed
+SD-102,Gantry 2,Book service visit,2026-05-14,Open
+SD-106,Gantry 6,Check document index,2026-05-18,Open
+SD-103,Gantry 3,Request updated quote,2026-05-11,Open
+SD-105,Gantry 5,Archive delivery note,2026-05-14,Closed

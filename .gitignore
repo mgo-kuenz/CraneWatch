@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+cranewatch.html
+CLAUDE.local.md
+.claude/skills/my-brief/
+.DS_Store
+Thumbs.db
